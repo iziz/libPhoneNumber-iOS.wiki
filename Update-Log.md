@@ -1,6 +1,7 @@
 ## [0.8.0] 
  * Remove singleton methods.
-    Use
+
+Use
 ```    
 [[NBPhoneNumberUtil alloc] init];
 ```
