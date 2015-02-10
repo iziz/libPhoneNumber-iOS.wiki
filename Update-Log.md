@@ -1,3 +1,6 @@
+## [0.8.1]
+ * NBMetadataHelper has one NBPhoneMetadata instance for cache.
+ 
 ## [0.8.0] 
  * Remove singleton methods.
 
