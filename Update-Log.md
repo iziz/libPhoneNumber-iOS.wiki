@@ -1,3 +1,6 @@
+## [0.8.2]
+ * Add deprecated method for backward compatibly.
+ 
 ## [0.8.1]
  * NBMetadataHelper has one NBPhoneMetadata instance for cache.
  
