@@ -1,3 +1,7 @@
+## [0.8.3]
+ * Update metadata from libPhoneNumber (2014-02-21)
+ * Static variable initialization and check its accessibility.
+
 ## [0.8.2]
  * Add deprecated method for backward compatibly.
  
