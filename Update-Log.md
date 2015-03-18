@@ -1,3 +1,6 @@
+## [0.8.4]
+ * Fix metadata concurrency issue. 
+
 ## [0.8.3]
  * Update metadata from libPhoneNumber (2014-02-21)
  * Static variable initialization and check its accessibility.
