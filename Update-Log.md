@@ -1,3 +1,10 @@
+## [0.8.5]
+ * Add isSuccessfulFormatting for "NBAsYouTypeFormatter"
+ * UnitTest code only work for Testing target.
+ * Update "NBAsYouTypeFormatter" from libphonenumber's changes.
+ * Remove deprecation mark for sharedInstance.
+ * Update metadata from libphonenumber-7.0.5
+
 ## [0.8.4]
  * Fix metadata concurrency issue. 
 
