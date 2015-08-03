@@ -1,3 +1,8 @@
+## [0.8.6]
+ * Update metadata from libphonenumber-66b388c
+ * Add method "getSupportedRegions"
+ * Remove static regular expression variables.
+
 ## [0.8.5]
  * Add isSuccessfulFormatting for "NBAsYouTypeFormatter"
  * UnitTest code only work for Testing target.
