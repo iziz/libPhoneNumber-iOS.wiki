@@ -1,3 +1,9 @@
+## [0.8.7]
+ * Dynamic framework target and [Carthage](https://github.com/Carthage/Carthage) support (by marmelroy)
+ * Fixing potential build error and module map warnings in Swift projects (by kylejm)
+ * Fixed build on watchOS 2 (by AriX)
+ * Added support for getting the supported regions by libPhoneNumber-iOS (by TiagoVeloso)
+
 ## [0.8.6]
  * Update metadata from libphonenumber-66b388c
  * Add method "getSupportedRegions"
