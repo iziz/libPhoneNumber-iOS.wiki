@@ -1,3 +1,26 @@
+## [0.8.12]
+ * Update metadata from libphonenumber-7.3.1
+ * Add GEO_MOBILE_COUNTRIES for "isNumberGeographical"
+ * Fix build error when modules are disabled
+
+## [0.8.11]
+ * Update metadata
+ * Cache CTTelephonyNetworkInfo in static instance
+ * Force linkage of NBMetadataCore.m
+ * Add *.gcno to .gitignore
+ * Remove warnings
+ * Change some build options
+ * Remove MBTextField.swift in framework
+
+## [0.8.10]
+ * Change target iOS version 4.3 to 6.0
+ * Change some build options
+ * Update metadata
+
+## [0.8.9], [0.8.8]
+ * Change some build options
+ * Update metadata
+
 ## [0.8.7]
  * Dynamic framework target and [Carthage](https://github.com/Carthage/Carthage) support (by marmelroy)
  * Fixing potential build error and module map warnings in Swift projects (by kylejm)
