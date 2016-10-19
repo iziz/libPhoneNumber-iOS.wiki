@@ -1,3 +1,6 @@
+## [0.8.13] ~ [0.8.17]
+ * Update metadata from libphonenumber
+
 ## [0.8.12]
  * Update metadata from libphonenumber-7.3.1
  * Add GEO_MOBILE_COUNTRIES for "isNumberGeographical"
