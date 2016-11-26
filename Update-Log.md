@@ -1,3 +1,10 @@
+## [0.9.1]
+ * Update metadata and its structures.
+ * Update unit test code
+ * Support tvOS (prev> watchOS, iOS)
+ * Fix framework name mismatching (USE libPhoneNumberiOS, libPhoneNumbertvOS, libPhoneNumberwatchOS)
+ * Update & clean up project files and schemes.
+
 ## [0.8.13] ~ [0.8.17]
  * Update metadata from libphonenumber
 
