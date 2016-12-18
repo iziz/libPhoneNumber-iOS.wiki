@@ -1,3 +1,6 @@
+## [0.9.2]
+ * Fix invalid-logic for extracting possible number (second step)
+
 ## [0.9.1]
  * Update metadata and its structures.
  * Update unit test code
