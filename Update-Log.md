@@ -1,3 +1,7 @@
+## [0.9.3]
+ * Update metadata
+ * Fix generator bug 
+
 ## [0.9.2]
  * Fix invalid-logic for extracting possible number (second step)
 
