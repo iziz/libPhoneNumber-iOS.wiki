@@ -1,3 +1,10 @@
+## [0.9.5]
+ * Update metadata
+ * Replace with compressed metadata.
+
+## [0.9.4]
+ * Update metadata
+
 ## [0.9.3]
  * Update metadata
  * Fix generator bug 
