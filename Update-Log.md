@@ -1,3 +1,7 @@
+## [0.9.10]
+ * Update metadata
+ * Fix some test code
+
 ## [0.9.5]
  * Update metadata
  * Replace with compressed metadata.
